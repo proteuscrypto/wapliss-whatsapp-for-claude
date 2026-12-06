@@ -1,8 +1,8 @@
 {
   "name": "wapliss-whatsapp",
   "displayName": "Wapliss WhatsApp",
-  "version": "0.8.0",
-  "description": "Send WhatsApp messages from Claude through Wapliss. Connect your account with OAuth 2.1 and link your WhatsApp device in the Wapliss panel.",
+  "version": "0.9.0",
+  "description": "Use your own WhatsApp from Claude through Wapliss: read and summarize chats and groups, see your latest messages, and send texts, files, locations, contacts and polls with your confirmation. Sign in with OAuth 2.1 and link your phone with a QR code in the Wapliss panel.",
   "author": {
     "name": "Wapliss",
     "url": "https://wapliss.com/"
@@ -14,5 +14,5 @@
   "documentationUrl": "https://github.com/proteuscrypto/wapliss-whatsapp-for-claude#readme",
   "repository": "https://github.com/proteuscrypto/wapliss-whatsapp-for-claude",
   "license": "MIT",
-  "keywords": ["whatsapp", "wapliss", "messaging", "mcp", "oauth"]
+  "keywords": ["whatsapp", "wapliss", "messaging", "chats", "groups", "mcp", "oauth"]
 }
