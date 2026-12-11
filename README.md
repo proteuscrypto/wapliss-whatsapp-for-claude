@@ -29,6 +29,12 @@
 
 ---
 
+## Wapliss for Claude | Wapliss para Claude
+
+**English:** Connect your own WhatsApp to Claude with Wapliss, a hosted WhatsApp MCP service. The current integration supports reading and summarizing chats, checking account status, and sending messages or supported media with your confirmation. [Create a free Wapliss account](https://wapliss.com/?utm_source=github&utm_medium=readme&utm_campaign=wapliss-whatsapp-for-claude) and follow the [Claude setup guide](https://wapliss.com/en/claude).
+
+**Español:** Conecta tu propio WhatsApp con Claude mediante el servicio MCP alojado de Wapliss. La integración actual permite consultar y resumir chats, revisar el estado de la cuenta y enviar mensajes o archivos compatibles con tu confirmación. [Crea una cuenta gratuita](https://wapliss.com/?utm_source=github&utm_medium=readme&utm_campaign=wapliss-whatsapp-for-claude) y sigue la [guía de configuración para Claude](https://wapliss.com/en/claude).
+
 ## What is Wapliss?
 
 [Wapliss](https://wapliss.com/), by [NetDigitalTech LLC](https://netdigitaltech.com/), is a WhatsApp gateway for AI assistants. You
