@@ -10,7 +10,7 @@ GitHub repository and does not require provider tokens or local configuration.
 
 **Provided by [Wapliss](https://wapliss.com/).**
 
-> **Main repository:** [proteuscrypto/wapliss](https://github.com/proteuscrypto/wapliss): every assistant, the full tool list, plans and FAQ. Also listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.proteuscrypto/wapliss) as `io.github.proteuscrypto/wapliss`.
+> **Main repository:** [wapliss/wapliss](https://github.com/wapliss/wapliss): every assistant, the full tool list, plans and FAQ. Also listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.wapliss/wapliss) as `io.github.wapliss/wapliss`.
 
 ## Setup
 
