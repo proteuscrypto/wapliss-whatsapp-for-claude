@@ -10,9 +10,9 @@
   "homepage": "https://wapliss.com/",
   "privacyPolicyUrl": "https://wapliss.com/privacy-policy",
   "termsOfServiceUrl": "https://wapliss.com/terms-of-service",
-  "supportUrl": "https://github.com/proteuscrypto/wapliss-whatsapp-for-claude/issues",
-  "documentationUrl": "https://github.com/proteuscrypto/wapliss-whatsapp-for-claude#readme",
-  "repository": "https://github.com/proteuscrypto/wapliss-whatsapp-for-claude",
+  "supportUrl": "https://github.com/wapliss/whatsapp-for-claude/issues",
+  "documentationUrl": "https://github.com/wapliss/whatsapp-for-claude#readme",
+  "repository": "https://github.com/wapliss/whatsapp-for-claude",
   "license": "MIT",
   "keywords": ["whatsapp", "wapliss", "messaging", "mcp", "oauth"]
 }
